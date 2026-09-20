@@ -1,0 +1,229 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Courageous Church Spiritual Gifts Assessment</title><style>
+:root{--cyan:#009FCA;--cyan2:#08B8DE;--cyan-dark:#007D9C;--cyan-pale:#EAF9FC;--yellow:#F4D000;--black:#17191C;--ink:#141F24;--muted:#66757B;--line:#DCE7EA;--white:#fff;--soft:#F5F9FA}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--soft);line-height:1.5}button{font:inherit;cursor:pointer}
+.brandbar{min-height:100px;display:flex;align-items:center;justify-content:center;padding:18px 24px;background:var(--cyan)}.brand-logo{width:min(150px,42vw);height:auto;filter:brightness(0) invert(1)}
+.hero{color:#fff;text-align:center;padding:72px 20px 84px;background:linear-gradient(135deg,var(--cyan) 0 54%,var(--black) 54% 78%,#25272A 78%)}.eyebrow{font-size:13px;font-weight:900;letter-spacing:.34em;text-transform:uppercase;margin:0 0 12px}.hero h1{margin:0;font-size:clamp(50px,10vw,92px);line-height:.88;font-weight:1000}.rule{width:100px;height:7px;background:var(--yellow);margin:25px auto 20px}.subhead{font-size:clamp(14px,2vw,19px);letter-spacing:.25em;font-weight:900;text-transform:uppercase;margin:0 0 14px}.lead{max-width:720px;margin:0 auto;font-size:clamp(17px,2.5vw,22px)}
+.features{max-width:1080px;margin:-32px auto 0;padding:0 18px 28px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;position:relative;z-index:2}.feature{background:#fff;border:1px solid #d6e5e8;border-radius:16px;padding:22px 16px;text-align:center;box-shadow:0 14px 32px rgba(16,53,62,.11)}.feature-icon{width:54px;height:54px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;color:#fff;background:var(--cyan);font-weight:1000}.feature h3{margin:0 0 5px;font-size:15px}.feature p{margin:0;color:var(--muted);font-size:13px}
+.scripture{max-width:1000px;margin:0 auto 24px;padding:26px 28px;border:1px solid #cae4ea;background:#F1FBFD;border-radius:16px;text-align:center}.quote{margin:0 auto 8px;max-width:840px;font-size:18px;font-style:italic}.ref{margin:0;color:var(--cyan-dark);font-size:12px;font-weight:900;letter-spacing:.24em}.start-wrap{text-align:center;padding:4px 20px 38px}.start-btn{border:0;border-radius:999px;padding:17px 32px;background:var(--yellow);color:var(--black);font-weight:1000;letter-spacing:.08em;box-shadow:0 9px 18px rgba(0,0,0,.13)}.tagline{margin:14px 0 0;color:var(--muted);font-size:12px;font-weight:900;letter-spacing:.15em;text-transform:uppercase}.footer{background:var(--black);color:#dfe8eb;padding:19px 22px;display:flex;justify-content:space-between;gap:15px;font-size:10px;font-weight:900;letter-spacing:.18em;text-transform:uppercase}
+.assessment-shell{display:none;max-width:1020px;margin:0 auto;padding:0 14px 60px}.assessment-top{background:var(--black);padding:16px 20px;display:flex;align-items:center;justify-content:space-between}.assessment-mini-logo{width:105px;height:auto;filter:brightness(0) invert(1)}.assessment-top span{color:#fff;font-size:11px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}.assessment-card{background:#fff;box-shadow:0 12px 34px rgba(16,53,62,.10)}.assessment-head{padding:30px;color:#fff;background:linear-gradient(135deg,var(--cyan),var(--cyan2))}.assessment-head h2{margin:0 0 5px;font-size:clamp(25px,4vw,38px);line-height:1.05}.assessment-head p{margin:0}.content{padding:28px}.progress-area{margin:0 0 27px}.progress-top{display:flex;justify-content:space-between;gap:10px;margin-bottom:8px;font-size:12px;color:var(--muted);font-weight:800}.bar{height:9px;background:#e6eef0;border-radius:999px;overflow:hidden}.bar>div{height:100%;background:var(--cyan)}.section-kicker{color:var(--cyan-dark);font-size:11px;font-weight:950;letter-spacing:.22em;text-transform:uppercase}.page h2{margin:2px 0 0;font-size:28px}.page-intro{color:var(--muted);margin:5px 0 19px}.question{border:1px solid var(--line);border-radius:12px;padding:17px;margin:13px 0}.question.invalid{border-color:#c62828;background:#fff8f8}.qtext{font-weight:700;margin-bottom:12px}.choices{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.choice input{position:absolute;opacity:0;pointer-events:none}.choice label{display:block;border:1px solid var(--line);border-radius:10px;padding:10px 6px;text-align:center;cursor:pointer;font-size:13px;background:#fbfdfd}.choice input:checked+label{background:var(--cyan);color:#fff;border-color:var(--cyan)}.buttons{display:flex;justify-content:space-between;gap:12px;margin-top:24px}.primary,.secondary{border:0;border-radius:10px;padding:13px 20px;font-size:15px;font-weight:900}.primary{background:var(--black);color:#fff}.secondary{background:#eaf1f3;color:var(--ink)}.error{color:#b3261e;font-weight:700;margin-top:10px;display:none}
+.results{display:none}.results.active{display:block}.results-hero{margin:-28px -28px 26px;padding:34px 28px;background:var(--black);color:#fff}.results-kicker{font-size:11px;font-weight:950;letter-spacing:.24em}.results-hero h2{margin:7px 0 8px;font-size:clamp(34px,7vw,58px);line-height:.98}.results-hero p{max-width:760px;margin:0;color:#dce7ea}.top-heading{display:flex;align-items:end;justify-content:space-between;gap:15px}.top-heading h3{margin:2px 0 8px;font-size:22px}.print-btn{border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 12px;font-weight:800}.top-gifts{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:10px 0 28px}.top-card{border:1px solid #cfe4e9;border-radius:14px;padding:18px 14px;background:linear-gradient(180deg,#f9feff,#eefafd);min-height:235px}.top-card.featured{background:linear-gradient(135deg,var(--cyan),var(--cyan2));color:#fff;border:0}.top-card .rank{font-size:11px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;opacity:.8}.top-card h3{margin:5px 0;color:var(--cyan-dark);font-size:18px}.top-card.featured h3{color:#fff}.score{font-size:25px;font-weight:1000}.top-card p{font-size:13px;color:var(--muted)}.top-card.featured p{color:#fff}.profile-wrap{display:grid;grid-template-columns:1.45fr .85fr;gap:18px}.profile,.next-step{border:1px solid var(--line);border-radius:14px;padding:20px;background:#fff}.profile h3,.next-step h3{margin:2px 0 12px}.score-row{display:grid;grid-template-columns:150px 1fr 42px;align-items:center;gap:9px;padding:9px 0;border-bottom:1px solid #edf2f3}.score-row span{font-size:13px}.meter{height:9px;background:#e9eff1;border-radius:999px;overflow:hidden}.meter i{display:block;height:100%;background:var(--cyan);border-radius:999px}.score-row strong{text-align:right;color:var(--cyan-dark)}.next-step{background:var(--black);color:#fff}.next-step h3{color:#fff}.next-step p{color:#d7e1e4;font-size:14px}.next-list{display:grid;gap:10px;margin-top:16px}.next-list>div{display:flex;gap:9px;font-size:13px}.next-list small{color:#b8c8cd}.check{display:grid;place-items:center;width:21px;height:21px;border-radius:50%;background:var(--cyan);color:#fff;font-weight:950;flex:0 0 auto}.gift-info{margin-top:25px}.gift-info>h3{margin:2px 0 7px;font-size:22px}.gift-info article{border-top:1px solid var(--line);padding:15px 0}.gift-info article h3{color:var(--cyan-dark)}.small{color:var(--muted);font-size:12px}.results-actions{text-align:center;margin-top:26px}
+@media(max-width:900px){.features{grid-template-columns:1fr 1fr}.top-gifts{grid-template-columns:repeat(2,1fr)}.profile-wrap{grid-template-columns:1fr}}@media(max-width:650px){.features{grid-template-columns:1fr}.footer{flex-direction:column;text-align:center}.content{padding:20px}.choices{grid-template-columns:1fr 1fr}.top-gifts{grid-template-columns:1fr}.assessment-top span{display:none}.progress-top{flex-direction:column}.score-row{grid-template-columns:120px 1fr 36px}}
+</style>
+<style media="print">
+  .start-btn,.print-btn,.buttons,.tagline,.footer { display:none !important; }
+  body { background:#fff !important; }
+  .assessment-shell { max-width:none !important; padding:0 !important; }
+  .assessment-top { display:none !important; }
+  .assessment-card { box-shadow:none !important; }
+</style>
+</head><body>
+<main id="landing">
+  <div class="brandbar"><img class="brand-logo" src="images/courageous-logo.png alt="Courageous Church"></div>
+  <section class="hero"><p class="eyebrow">Discover Your</p><h1>SPIRITUAL<br>GIFTS</h1><div class="rule"></div><p class="subhead">Understand. Serve. Make an Impact.</p><p class="lead">God has uniquely designed you with gifts to make a difference. Discover how He has equipped you to serve.</p></section>
+  <section class="features">
+    <article class="feature"><div class="feature-icon">80</div><h3>80 QUESTIONS</h3><p>Answer statements about your natural tendencies, interests, and ways you serve.</p></article>
+    <article class="feature"><div class="feature-icon">≈7</div><h3>ABOUT 7 MINUTES</h3><p>Set aside a few quiet minutes to focus and answer honestly.</p></article>
+    <article class="feature"><div class="feature-icon">16</div><h3>16 SPIRITUAL GIFTS</h3><p>See your strongest areas and your complete gift profile.</p></article>
+    <article class="feature"><div class="feature-icon">♥</div><h3>FIND YOUR PLACE</h3><p>Explore how your gifts may help you serve at Courageous Church and beyond.</p></article>
+  </section>
+  <section class="scripture"><p class="quote">“Have I not commanded you? Be strong and courageous. Do not be afraid; do not be discouraged, for the Lord your God will be with you wherever you go.”</p><p class="ref">JOSHUA 1:9</p></section>
+  <div class="start-wrap"><button id="startAssessmentBtn" class="start-btn" type="button">START ASSESSMENT&nbsp; →</button><p class="tagline">Become Courageous. Live Fearless.</p></div>
+  <footer class="footer"><span>Courageous Church</span><span>People &nbsp;|&nbsp; Purpose &nbsp;|&nbsp; A Greater Tomorrow</span></footer>
+</main>
+<section id="assessmentShell" class="assessment-shell">
+  <div class="assessment-top"><img class="assessment-mini-logo" src="images/courageous-logo.png alt="Courageous Church"><span>Spiritual Gifts Assessment</span></div>
+  <div class="assessment-card"><div class="assessment-head"><h2>Courageous Church Spiritual Gifts Assessment</h2><p>Answer honestly based on how you naturally respond.</p></div>
+  <div class="content"><div id="assessment"></div><section id="results" class="results"></section></div></div>
+</section>
+<noscript><div style="padding:30px;font-family:Arial,sans-serif">JavaScript is required for this assessment. Please enable JavaScript and refresh the page.</div></noscript>
+<script>
+const questions = ["I naturally create structure when a ministry project feels disorganized.", "I enjoy helping people understand biblical truths in a way that makes sense to them.", "When someone needs to make an important decision, I often help them see a wise path forward.", "I genuinely enjoy investing in people over time and helping them grow spiritually.", "I naturally look for opportunities to introduce people to Jesus.", "People often look to me to provide direction when a group needs to move forward.", "I am deeply moved when I see someone hurting, struggling, or overlooked.", "I am willing to give financially or materially when I believe it will advance God's work.", "I enjoy working with my hands to build, create, repair, or improve things that support ministry.", "I sometimes feel compelled to communicate a truth that I believe God wants people to hear.", "I regularly feel drawn to pray specifically for people, situations, or places and keep praying over time.", "I am energized when I can use musical or worship-related abilities to help others praise God.", "I am comfortable supporting someone else's ministry vision by handling whatever tasks are needed.", "I notice practical needs and often find myself doing something to meet them.", "I naturally look for ways to help people feel welcomed, included, and at home.", "I can motivate people to pursue what God has called them to do.", "I enjoy creating systems that make ministry easier and more effective.", "I enjoy explaining Scripture and helping others apply it to everyday life.", "I can take biblical principles and apply them appropriately to complicated situations.", "I am energized by helping people become stronger and more confident in their faith.", "I am willing to walk alongside someone through a long season of growth or difficulty.", "I have a strong desire to comfort people who are experiencing pain.", "I tend to be generous even when no one knows that I have given.", "I can take a practical idea and figure out how to construct or create what is needed.", "I am willing to speak difficult truths when I believe doing so will help people follow God.", "I am sensitive to prayer needs that others may not notice and feel compelled to bring them before God.", "I naturally take responsibility when a group needs someone to lead.", "I am comfortable stepping into unfamiliar situations when I believe God is leading me there.", "I enjoy connecting people, ideas, or resources across different groups and communities.", "I prefer to contribute behind the scenes when there is a practical need to be met.", "I am good at keeping track of details, deadlines, and responsibilities.", "I enjoy creating an environment where people feel comfortable enough to connect.", "I can break down a complicated biblical concept into something easier to understand.", "People often tell me that something I said gave them courage or helped them keep going.", "I care about people beyond the moment they first connect with a church or ministry.", "I can talk about my relationship with Jesus naturally with people who have different beliefs or backgrounds.", "I am especially sensitive to the emotional needs of people who are hurting.", "I see my financial and material resources as opportunities to participate in God's work.", "I am energized by hands-on projects where I can use tools, materials, or creative skill to solve a ministry need.", "I sometimes recognize a spiritual truth or warning before others seem to see it.", "I am willing to spend focused time praying for God's intervention even when I cannot personally change the situation.", "I am deeply moved by opportunities to help people focus their hearts on God through music or worship.", "I am comfortable making decisions that affect a group when leadership is needed.", "I enjoy helping ministries or people connect with resources, opportunities, or relationships beyond their immediate environment.", "I find satisfaction in meeting practical needs without needing recognition.", "I am attentive to small details that can make a person's experience better.", "I enjoy turning a vision into specific steps, assignments, and deadlines.", "I often see connections between biblical principles that others may not immediately notice.", "I naturally challenge people to take the next step when they are capable of more.", "I feel responsible for helping people remain connected and cared for within a community.", "I can explain the message of Jesus clearly to someone who has little or no church background.", "I find myself wanting to ease the suffering of others, even when doing so requires personal sacrifice.", "I am willing to sacrifice financially so that someone else or a ministry can have what it needs.", "I often carry people or situations on my heart and pray for them with persistence.", "I notice how music, sound, or creative expression can help create an atmosphere where people engage with God.", "I am excited by opportunities to help establish, develop, or expand ministry in new places or new ways.", "I would rather roll up my sleeves and help than simply talk about what needs to be done.", "I enjoy coordinating people and resources so that a ministry can operate smoothly.", "I enjoy bringing people together around a meal, gathering, or shared experience.", "I enjoy helping people discover what Scripture says and why it matters.", "I often know how to approach a sensitive situation in a way that is both truthful and helpful.", "I naturally notice potential in people and want to help them develop it.", "I am willing to stay committed to people even when helping them is inconvenient or difficult.", "I can influence people toward a shared goal while keeping the focus on God's purposes.", "I am particularly attentive to people who may be experiencing emotional, relational, or personal distress.", "I am excited when I can use my resources to help make ministry or someone's life better.", "I enjoy planning and carrying out physical or technical projects from concept to completion.", "I feel a strong responsibility to communicate a message when I believe God has placed it on my heart.", "I am willing to stand in prayer for someone or something even when results are not immediate.", "I am willing to keep praying for a person, situation, or place until I sense that God has answered or redirected me.", "I am comfortable building relationships with people from cultures or backgrounds different from my own.", "I enjoy doing ordinary things that make someone else's responsibilities lighter.", "I can communicate the core message of the gospel in a simple and understandable way.", "I enjoy finding biblical solutions to real problems facing people or the church.", "I naturally encourage people to keep pursuing Christ when they feel discouraged or stuck.", "I enjoy helping people discover how they can become more effective in serving others.", "Conversations about Jesus naturally come up when I am building relationships with people who don't follow Him.", "I enjoy making sure people who are new or unfamiliar with a group do not feel like outsiders.", "I know how to find reliable information when I don't have the answer to a question.", "I am willing to practice and prepare so I can contribute musically or creatively to a worship environment."];
+const giftMap = {"Administration": [1, 17, 31, 47, 59], "Craftsmanship": [9, 24, 39, 68, 79], "Evangelism": [5, 36, 51, 64, 77], "Exhortation": [20, 34, 49, 63, 75], "Giving": [8, 23, 38, 53, 67], "Helps": [13, 29, 44, 57, 71], "Hospitality": [15, 32, 46, 60, 78], "Intercession": [11, 26, 41, 55, 70], "Leadership": [6, 16, 27, 43, 65], "Mercy": [7, 22, 37, 52, 66], "Music / Worship": [12, 28, 42, 56, 80], "Pastor / Shepherd": [4, 21, 35, 50, 76], "Prophecy": [10, 25, 40, 54, 69], "Service": [14, 30, 45, 58, 72], "Teaching": [2, 18, 33, 61, 73], "Wisdom": [3, 19, 48, 62, 74]};
+const giftDescriptions = {"Administration": {"description": "The gift of administration is the divine strength or ability to organize multiple tasks and groups of people to accomplish these tasks.", "scripture": "Luke 14:28-30; Acts 6:1-7; 1 Corinthians 12:28", "teams": "All Teams"}, "Craftsmanship": {"description": "The gift of craftsmanship is the divine strength or ability to plan, build, and work with your hands in construction environments to accomplish multiple ministry applications.", "scripture": "Exodus 30:22; Exodus 31:3-11; 2 Chronicles 34:9-13; Acts 18:2-3", "teams": "Production, CCK, NXT GEN YTH, Parking, Live Stream Team, Content Team, Graphics"}, "Evangelism": {"description": "The gift of evangelism is the divine strength or ability to help non-Christians take the necessary steps to becoming a born-again Christian.", "scripture": "Acts 8:5-6, 8:26-40, 14:21, 21:8; Ephesians 4:11-14", "teams": "Next Steps"}, "Exhortation": {"description": "The gift of exhortation is the divine strength or ability to encourage others through the written or spoken word and Biblical truth.", "scripture": "Acts 14:22; Romans 12:8; 1 Timothy 4:13; Hebrews 10:24-25", "teams": "CCK, NXT GEN YTH, Next Steps, Parking, Hospitality"}, "Giving": {"description": "The gift of giving is the divine strength or ability to produce wealth and to give by tithes and offerings for the purpose of advancing the Kingdom of God on earth.", "scripture": "Mark 12:41-44; Romans 12:8; 2 Corinthians 8:1-7, 9:2-7", "teams": "Kingdom Builders (information upon request)"}, "Helps": {"description": "The gift of helps is the divine strength or ability to work in a supportive role for the accomplishment of tasks in Christian ministry.", "scripture": "Mark 15:40-41; Acts 9:36; Romans 16:1-2; 1 Corinthians 12:28", "teams": "All Teams"}, "Hospitality": {"description": "The gift of hospitality is the divine strength or ability to create warm, welcoming environments for others in places such as your home, office, or church.", "scripture": "Acts 16:14-15; Romans 12:13, 16:23; Hebrews 13:1-2; 1 Peter 4:9", "teams": "Hospitality, Next Steps, Parking"}, "Intercession": {"description": "The gift of intercession is the divine strength or ability to stand in the gap in prayer for someone, something, or someplace, believing for profound results.", "scripture": "Hebrews 7:25; Colossians 1:9-12, 4:12-13; James 5:14-16", "teams": "Prayer"}, "Leadership": {"description": "The gift of leadership is the divine strength or ability to influence people at their level while directing and focusing them on the big picture, vision, or idea.", "scripture": "Romans 12:8; 1 Timothy 3:1-13, 5:17; Hebrews 13:17", "teams": "All Teams"}, "Mercy": {"description": "The gift of mercy is the divine strength or ability to feel empathy and to care for those who are hurting in any way.", "scripture": "Matthew 9:35-36; Mark 9:41; Romans 12:8; 1 Thessalonians 5:14", "teams": "Prayer"}, "Music / Worship": {"description": "The gift of music/worship is the divine strength or ability to sing, dance, or play an instrument primarily for the purpose of helping others worship God.", "scripture": "Deuteronomy 31:22; 1 Samuel 16:16; 1 Chronicles 16:41-42; 2 Chronicles 5:12-13, 34:12; Psalm 150", "teams": "Worship, Production"}, "Pastor / Shepherd": {"description": "The gift of pastor/shepherd is the divine strength or ability to care for the personal needs of others by nurturing and mending life issues.", "scripture": "John 10:1-18; Ephesians 4:11-14; 1 Timothy 3:1-7; 1 Peter 5:1-3", "teams": "CCK, NXT GEN YTH, Hospitality, Next Steps"}, "Prophecy": {"description": "The gift of prophecy is the divine strength or ability to boldly speak and bring clarity to scriptural and doctrinal truth, in some cases foretelling God's plan.", "scripture": "Acts 2:37-40, 7:51-53, 26:24-29; 1 Corinthians 14:1-4; 1 Thessalonians 1:5", "teams": "Prayer"}, "Service": {"description": "The gift of serving is the divine strength or ability to do small or great tasks in working for the overall good of the body of Christ.", "scripture": "Acts 6:1-7; Romans 12:7; Galatians 6:10; 1 Timothy 1:16-18; Titus 3:14", "teams": "All Teams"}, "Teaching": {"description": "The gift of teaching is the divine strength or ability to study and learn from the Scriptures primarily to bring understanding and depth to other Christians.", "scripture": "Acts 18:24-28, 20:20-21; 1 Corinthians 12:28; Ephesians 4:11-14", "teams": "CCK, NXT GEN YTH"}, "Wisdom": {"description": "The gift of wisdom is the divine strength or ability to apply the truths of Scripture in a practical way, producing the fruitful outcome and character of Jesus Christ.", "scripture": "Acts 6:3,10; 1 Corinthians 2:6-13, 12:8", "teams": "All Teams"}};
+
+let currentPage = 0;
+const pageStarts = [0,10,20,30,40,50,60,70];
+const sectionNames = ['Getting Started','Discovering Your Gifts','How You Relate','How You Serve','How You Lead','How You Connect','How You Grow','Bringing It Together'];
+
+function getEl(id){ return document.getElementById(id); }
+
+function startAssessment(){
+  getEl('landing').style.display='none';
+  getEl('assessmentShell').style.display='block';
+  getEl('assessment').style.display='block';
+  getEl('results').classList.remove('active');
+  currentPage=0;
+  renderPage();
+}
+
+function renderPage(){
+  const assessment=getEl('assessment');
+  const start=pageStarts[currentPage];
+  const end=start+10;
+  const pct=Math.round((currentPage/8)*100);
+  const page=document.createElement('section');
+  page.className='page active';
+  page.innerHTML =
+    '<div class="progress-area">' +
+      '<div class="progress-top"><span>Section '+(currentPage+1)+' of 8 · Questions '+(start+1)+'–'+end+' of 80</span><span>'+pct+'% complete</span></div>' +
+      '<div class="bar"><div style="width:'+pct+'%"></div></div>' +
+    '</div>' +
+    '<div class="section-kicker">SECTION '+(currentPage+1)+'</div>' +
+    '<h2>'+sectionNames[currentPage]+'</h2>' +
+    '<p class="page-intro">How much does each statement describe you? Choose one response for each statement.</p>';
+
+  for(let i=start;i<end;i++){
+    const q=document.createElement('div');
+    q.className='question';
+    q.id='qbox'+(i+1);
+    q.innerHTML =
+      '<div class="qtext">'+(i+1)+'. '+questions[i]+'</div>' +
+      '<div class="choices">' +
+      [1,2,3,4,5].map(function(v){
+        const labels=['Not at all','Rarely','Sometimes','Often','Very much'];
+        return '<div class="choice">' +
+          '<input type="radio" name="q'+(i+1)+'" id="q'+(i+1)+'_'+v+'" value="'+v+'">' +
+          '<label for="q'+(i+1)+'_'+v+'">'+v+'<br><span style="font-weight:400;font-size:11px">'+labels[v-1]+'</span></label>' +
+          '</div>';
+      }).join('') +
+      '</div>';
+    page.appendChild(q);
+  }
+
+  const error=document.createElement('div');
+  error.className='error';
+  error.id='error';
+  error.textContent='Please answer every statement on this page before continuing.';
+  page.appendChild(error);
+
+  const buttons=document.createElement('div');
+  buttons.className='buttons';
+
+  const back=document.createElement('button');
+  back.type='button';
+  back.className='secondary';
+  back.textContent='Back';
+  back.style.visibility=currentPage===0 ? 'hidden' : 'visible';
+  back.addEventListener('click', previousPage);
+
+  const next=document.createElement('button');
+  next.type='button';
+  next.className='primary';
+  next.textContent=currentPage===7 ? 'See My Results' : 'Next';
+  next.addEventListener('click', currentPage===7 ? finishAssessment : nextPage);
+
+  buttons.appendChild(back);
+  buttons.appendChild(next);
+  page.appendChild(buttons);
+
+  assessment.innerHTML='';
+  assessment.appendChild(page);
+  window.scrollTo(0,0);
+}
+
+function pageComplete(){
+  const start=pageStarts[currentPage], end=start+10;
+  let ok=true;
+  for(let i=start;i<end;i++){
+    const selected=document.querySelector('input[name="q'+(i+1)+'"]:checked');
+    const box=getEl('qbox'+(i+1));
+    if(box) box.classList.toggle('invalid', !selected);
+    if(!selected) ok=false;
+  }
+  const error=getEl('error');
+  if(error) error.style.display=ok ? 'none' : 'block';
+  if(!ok){
+    const box=getEl('qbox'+(start+1));
+    if(box) box.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  return ok;
+}
+
+function nextPage(){
+  if(pageComplete()){
+    currentPage++;
+    renderPage();
+  }
+}
+
+function previousPage(){
+  if(currentPage>0){
+    currentPage--;
+    renderPage();
+  }
+}
+
+function finishAssessment(){
+  if(!pageComplete()) return;
+  const answers={};
+  for(let i=1;i<=80;i++){
+    const radio=document.querySelector('input[name="q'+i+'"]:checked');
+    if(!radio) return;
+    answers[i]=Number(radio.value);
+  }
+
+  const scores={};
+  Object.entries(giftMap).forEach(function(entry){
+    const gift=entry[0], nums=entry[1];
+    scores[gift]=nums.reduce(function(sum,n){ return sum+answers[n]; },0);
+  });
+  showResults(scores);
+}
+
+function showResults(scores){
+  getEl('assessment').style.display='none';
+  const results=getEl('results');
+  const sorted=Object.entries(scores).sort(function(a,b){return b[1]-a[1];});
+  const top=sorted.slice(0,5);
+
+  results.innerHTML =
+    '<div class="results-hero">' +
+      '<div class="results-kicker">ASSESSMENT COMPLETE</div>' +
+      '<h2>YOUR SPIRITUAL GIFTS</h2>' +
+      '<p>Congratulations on discovering areas where God may have gifted you to serve. Use these results as a starting point for prayer, growth, and meaningful opportunities to serve.</p>' +
+    '</div>' +
+    '<div class="top-heading"><div><span class="section-kicker">YOUR TOP 5</span><h3>Strongest Gift Areas</h3></div>' +
+      '<button class="print-btn" id="printResults" type="button">Print Results</button></div>' +
+    '<div class="top-gifts">' +
+      top.map(function(x,i){
+        return '<div class="top-card '+(i===0?'featured':'')+'">' +
+          '<div class="rank">Top '+(i+1)+'</div><h3>'+x[0]+'</h3><div class="score">'+x[1]+' / 25</div>' +
+          '<p>'+giftDescriptions[x[0]].description+'</p></div>';
+      }).join('') +
+    '</div>' +
+    '<div class="profile-wrap">' +
+      '<div class="profile"><span class="section-kicker">ALL 16 SPIRITUAL GIFTS</span><h3>Your Full Gift Profile</h3>' +
+        sorted.map(function(x){
+          return '<div class="score-row"><span>'+x[0]+'</span><div class="meter"><i style="width:'+(x[1]/25*100)+'%"></i></div><strong>'+x[1]+'</strong></div>';
+        }).join('') +
+      '</div>' +
+      '<div class="next-step"><span class="section-kicker" style="color:var(--yellow)">YOUR NEXT STEP</span><h3>Explore Where You Can Serve</h3>' +
+        '<p>Your results can help you explore ways to serve, but they do not place you in a box. Pray over your results, talk with a trusted leader, and consider opportunities that allow your gifts to grow.</p>' +
+        '<div class="next-list">'+
+          top.map(function(x){return '<div><span class="check">✓</span><span><strong>'+x[0]+'</strong><br><small>'+giftDescriptions[x[0]].teams+'</small></span></div>';}).join('')+
+        '</div>' +
+      '</div>' +
+    '</div>' +
+    '<div class="gift-info"><span class="section-kicker">USING YOUR SPIRITUAL GIFTS</span><h3>Explore Your Results</h3>' +
+      '<p class="intro-copy">The information below connects each of your strongest gifts with Scripture and areas of ministry at Courageous Church.</p>' +
+      top.map(function(x){
+        const d=giftDescriptions[x[0]];
+        return '<article><h3>'+x[0]+' <span>— '+x[1]+'/25</span></h3><p>'+d.description+'</p>' +
+          '<p class="small"><strong>Scripture:</strong> '+d.scripture+'</p>' +
+          '<p class="small"><strong>Explore serving with:</strong> '+d.teams+'</p></article>';
+      }).join('') +
+    '</div>' +
+    '<p class="small">This assessment is a tool for reflection and ministry exploration. Results are not a definitive statement about your calling or spiritual maturity.</p>' +
+    '<div class="results-actions"><button class="start-btn" id="retakeAssessment" type="button">TAKE ASSESSMENT AGAIN</button></div>';
+
+  results.classList.add('active');
+  getEl('printResults').addEventListener('click',function(){window.print();});
+  getEl('retakeAssessment').addEventListener('click',function(){window.location.reload();});
+  window.scrollTo(0,0);
+}
+
+document.addEventListener('DOMContentLoaded', function(){
+  const start=getEl('startAssessmentBtn');
+  if(start) start.addEventListener('click',startAssessment);
+});
+</script></body></html>
